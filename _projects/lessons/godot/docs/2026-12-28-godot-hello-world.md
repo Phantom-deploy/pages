@@ -13,15 +13,29 @@ toc: true
 
 ## Make the project
 
+Your own projects get a folder of their own, called `godot`. Make it first, because Godot doesn't.
+
+**Mac or Linux:**
+
+```bash
+mkdir -p ~/godot
+```
+
+**Windows,** in your Ubuntu terminal, with your Windows user name for `YOUR_NAME`:
+
+```bash
+mkdir -p "/mnt/c/Users/YOUR_NAME/godot"
+```
+
 1. Close the game's project with **Project > Quit to Project List**.
 2. In the Project Manager, click **Create**.
-3. Name it `Catch the Coins`. Save it in a folder called `godot` in your home folder, such as `C:\Users\YOUR_NAME\godot` on Windows or `~/godot` on a Mac.
-4. For **Renderer**, choose **Compatibility**. It runs on the most computers.
+3. Name it `Catch the Coins`, and choose your new `godot` folder for where to save it. On Windows that's `C:\Users\YOUR_NAME\godot`.
+4. For **Renderer**, choose **Compatibility**. It works on older computers too.
 5. Click **Create** again. The editor opens.
 
 ## Look at the files
 
-Open the project's folder outside Godot. Files that start with a dot can be hidden, so in a terminal use `ls -a`. It's small, but it has the same kinds of files as the real game:
+Open the project's folder outside Godot. Files that start with a dot can be hidden. To see them, run `ls -a` in that folder in a terminal. It's small, but it has the same kinds of files as the real game:
 
 | File | What it is |
 | --- | --- |
@@ -97,11 +111,13 @@ Open `vr-game` again and look at `scripts/parts/fan_spin.gd`. It turns the fans 
 | --- | --- |
 | Nothing in **Output** | The script is on `Node2D`. It has a small script icon beside it in the **Scene** panel |
 | An error about indentation | Paste the script again, and use tabs only |
-| The coin game or OCS VR starts instead | You clicked the play sign. Use the clapperboard to run this scene |
+| Godot asks for a main scene | You clicked the play sign. Use the clapperboard to run this scene |
 
 ## What to do next
 
 You've finished **Getting Started with Godot**. Pick what you want to do:
 
 - **Make a game:** learn the ideas in [How Godot Works]({{ site.baseurl }}/godot/how-it-works), then build [Your First Godot Game]({{ site.baseurl }}/godot/first-game) in the project you just made.
+- **Use the game in class:** do the [Unit 4 lesson on building a PC]({{ site.baseurl }}/csp/unit-4/build-a-pc).
+- **See what you've finished:** open [OCS VR]({{ site.baseurl }}/vrexperience/).
 - **Get ready for a headset:** read [Godot Plugins and Quest Setup]({{ site.baseurl }}/godot/plugins).
