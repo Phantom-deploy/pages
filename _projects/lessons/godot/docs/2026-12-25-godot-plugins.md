@@ -156,4 +156,4 @@ Godot's guide to [deploying to Android headsets](https://docs.godotengine.org/en
 | The export complains about ETC2 or ASTC | Turn on **Import ETC2 ASTC** in the project settings, with **Advanced Settings** on |
 | A teammate's project misses the plugin | Commit the `addons` folder |
 
-**Back to:** [Godot Start Here]({{ site.baseurl }}/godot/)
+**Back to:** [Getting Started with Godot]({{ site.baseurl }}/godot/)
