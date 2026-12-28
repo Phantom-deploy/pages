@@ -81,4 +81,4 @@ Every lesson works this way: a scene for what you see, and a part of that file f
 </ol>
 </details>
 
-**Next:** [How Godot Works]({{ site.baseurl }}/godot/how-it-works)
+**Next:** [Hello World in Godot]({{ site.baseurl }}/godot/hello-world)
