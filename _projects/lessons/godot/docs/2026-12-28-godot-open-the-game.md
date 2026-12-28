@@ -79,4 +79,4 @@ A **scene** (`.tscn`) is a saved group of objects. A **script** (`.gd`) is the c
 | The bar looks stuck | Wait. A few big models take most of the time |
 | Godot says the project was made in another version | You have a different Godot. Get 4.7.2 from [step 1]({{ site.baseurl }}/godot/setup) |
 
-**Next:** [How Godot Works]({{ site.baseurl }}/godot/how-it-works)
+**Next:** [Run the OCS VR Game]({{ site.baseurl }}/godot/run-the-game)
