@@ -30,10 +30,12 @@ A **lesson** is one job in the game, like plugging in a monitor. There are 30 of
 | Card | What it's for |
 | --- | --- |
 | **Story Mode** | The lessons in order, one after another. **Start here** |
-| **Free Play** | The same lessons, but you pick any one you like |
+| **Free Play** | Pick any lesson you like, in any order. It also has three extra building challenges |
 | **Open World** | No lesson at all. You get a desk and every part, and build what you want |
 
 Story Mode has two chapters. **IRL** is about real things you can touch, like PCs and cables. **Cloud** goes inside the internet.
+
+Each group of lessons has a guide on this website, with what you do and why it matters. The cards on the [OCS VR page]({{ site.baseurl }}/vrexperience/) lead to them.
 
 **On a Quest** it's the same game with the same lessons, but you pick parts up with the controllers instead of the mouse. We haven't tested it on a real headset yet, so use your computer for now.
 
@@ -58,11 +60,11 @@ You just played `unbox.tscn`. Now look inside it.
 
 1. Stop the game and go back to the editor.
 2. Open `scenes/setup_pc/unbox.tscn`. The **Scene** panel lists everything on the desk: the tower, the monitor, and a spot for each one.
-3. Open `data/modules.json` and search for `"unbox"`. The words you read in the game are here, and so are the hints and the points.
-4. Change one hint, save the file, run the scene again and drop a part in the wrong place. Your words come up.
+3. Open `data/modules.json` and search for `Desk/TowerSpot`. Under it is the `hint` you get when you put the wrong part on the tower's spot.
+4. Change that hint and save the file. Run the scene again and drop the **keyboard** on the spot marked **Tower**. Your words come up.
 5. To put it back, undo your change and save again.
 
-The same code runs all 30 lessons. What makes each one different is its scene and its part of that file.
+Every lesson works this way: a scene for what you see, and a part of that file for the words, the hints and the points.
 
 ## Check yourself
 
