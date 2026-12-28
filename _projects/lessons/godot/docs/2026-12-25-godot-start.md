@@ -9,7 +9,7 @@ breadcrumb: true
 toc: true
 ---
 
-**Godot** is a free, open source game engine. You build a game out of small pieces in a visual editor and write short scripts to bring them to life. It makes 2D games, 3D games and VR apps, and the whole editor is one download of a single program.
+**Godot** is a free, open source game engine. You build a game out of small pieces in a visual editor and write short scripts to control them. It makes 2D games, 3D games and VR apps, and the whole editor is one download of a single program.
 
 Our team uses it to build [OCS VR](https://github.com/Open-Coding-Society/vr-game), a game that teaches how computers and networks work. You start by opening that real game on your own computer, and then you learn to make your own.
 
@@ -32,7 +32,7 @@ You don't need any game experience. If you know what a variable and a function a
 
 ## Why learn it as a CSP student
 
-Godot uses the same ideas as the class, in a place where you can see them move:
+Godot uses ideas from class, and you see each one work on the screen:
 
 - **Variables** hold the score.
 - **Conditionals** decide whether you caught the coin.

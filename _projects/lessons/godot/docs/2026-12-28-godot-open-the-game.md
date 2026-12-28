@@ -34,7 +34,7 @@ git clone https://github.com/Open-Coding-Society/vr-game.git
 **Windows.** Godot is a Windows program, so the game goes in a Windows folder, not inside Ubuntu. Open your Ubuntu terminal and run these one at a time. Change `YOUR_NAME` to your Windows user name:
 
 ```bash
-cd /mnt/c/Users/YOUR_NAME
+cd "/mnt/c/Users/YOUR_NAME"
 mkdir -p opencs
 cd opencs
 git clone https://github.com/Open-Coding-Society/vr-game.git
