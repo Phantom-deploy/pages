@@ -20,6 +20,7 @@ Our team uses it to build [OCS VR](https://github.com/Open-Coding-Society/vr-gam
 | 1 | [Install Godot]({{ site.baseurl }}/godot/setup) | Godot is on your computer |
 | 2 | [Open the OCS VR Game]({{ site.baseurl }}/godot/open-the-game) | The real game is open in your editor |
 | 3 | [Run the OCS VR Game]({{ site.baseurl }}/godot/run-the-game) | The game is running, and you know which file started it |
+| 4 | [Explore the OCS VR Game]({{ site.baseurl }}/godot/explore-the-game) | You've finished Act 1 and changed one line of the game |
 
 ## Then build your own
 

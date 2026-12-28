@@ -72,4 +72,4 @@ The **Output** panel at the bottom of the editor shows messages from the game wh
 | A message about OpenXR in the Output panel | That's normal without a headset. The game still runs in a window |
 | The game is slow | Close other big programs, and plug your laptop in |
 
-**Next:** [How Godot Works]({{ site.baseurl }}/godot/how-it-works)
+**Next:** [Explore the OCS VR Game]({{ site.baseurl }}/godot/explore-the-game)
