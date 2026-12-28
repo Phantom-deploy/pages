@@ -13,11 +13,42 @@ You will build a game where coins fall and you slide left and right to catch the
 
 ![The finished game, with the player at the bottom, coins falling and the score at the top]({{ site.baseurl }}/images/projects/godot/game.png)
 
-Start with the empty `Catch the Coins` project from [the setup post]({{ site.baseurl }}/godot/setup). You don't need any artwork, because every new project comes with the Godot icon, `icon.svg`.
+You need Godot from [step 1]({{ site.baseurl }}/godot/setup). You don't need any artwork, because every new project comes with the Godot icon, `icon.svg`.
 
 On a Mac, use **Cmd** wherever this post says Ctrl.
 
-## 1. The player
+## 1. Make the project
+
+1. In Godot's **Project Manager**, click **Create**.
+2. Name it `Catch the Coins` and choose where to save it. Godot makes a new folder for it there.
+3. For **Renderer**, choose **Compatibility**. It runs on the most computers. For a Quest game you would choose **Mobile**.
+4. Click **Create** again. The editor opens.
+
+A Godot project is just a folder. The file `project.godot` marks it as a project, and everything else you make goes beside it.
+
+## 2. Check that it works
+
+1. In the **Scene** panel, click **2D Scene**. You get one node called `Node2D`.
+2. Right click it, choose **Attach Script**, and click **Create**.
+3. Delete everything in the new script and paste this in:
+
+    ```gdscript
+    extends Node2D
+
+
+    func _ready() -> void:
+    	print("Hello, Godot!")
+    ```
+
+4. Click **Run Current Scene** at the top right of the editor. It's the clapperboard with the play sign, the fourth button here. Save the scene as `hello.tscn` when Godot asks.
+
+    ![The run buttons at the top right of the Godot editor]({{ site.baseurl }}/images/projects/godot/run-buttons.png)
+
+An empty window opens, and `Hello, Godot!` appears in the **Output** panel at the bottom of the editor. That is your first Godot program.
+
+**Copying code:** GDScript uses indentation like Python does. Use tabs, and don't mix tabs and spaces in one file.
+
+## 3. The player
 
 1. Make a new scene with **Scene > New Scene**. Click **Other Node**, choose **Area2D** and click **Create**.
 2. Rename the node to `Player`. Use this exact name, because the coin looks for it.
@@ -43,7 +74,7 @@ func _process(delta: float) -> void:
 - `Input.get_axis` gives `-1` for the left arrow, `1` for the right arrow and `0` for neither.
 - `clampf` keeps a number between a smallest and a largest value, so the player can't leave the screen.
 
-## 2. The coin
+## 4. The coin
 
 1. Make another new scene with an **Area2D** and rename it to `Coin`.
 2. Drag in `icon.svg` again, set its **Position** to `0, 0` and its **Scale** to `0.3, 0.3`.
@@ -81,7 +112,7 @@ Now connect the coin's own signal, so that function runs:
 
 `queue_free()` deletes the coin. Without it, missed coins would keep falling below the screen forever and slowly fill up memory.
 
-## 3. The main scene
+## 5. The main scene
 
 1. Make a new **2D Scene** and rename the node to `Main`.
 2. Drag `player.tscn` from the FileSystem panel into the view, and set its **Position** to `576, 560`.
@@ -115,9 +146,9 @@ Then click `Timer`, open the **Signals** tab, double click `timeout` and connect
 
 Once a second, the timer runs `_on_timer_timeout`. It makes a new coin with `instantiate()`, puts it at a random spot above the screen, listens for its `caught` signal and adds it to the game.
 
-## 4. Play it
+## 6. Play it
 
-Press **F5**. Godot asks for a main scene the first time, so choose **Select Current** while `main.tscn` is open. Use the left and right arrow keys to catch the coins.
+Click **Run Project**, the play sign at the top right. Godot asks for a main scene the first time, so choose **Select Current** while `main.tscn` is open. Use the left and right arrow keys to catch the coins.
 
 ## If something is wrong
 

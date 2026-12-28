@@ -42,36 +42,4 @@ You need a Windows, Mac or Linux computer. Godot doesn't run on phones or Chrome
 2. If the words are too small or too big, click **Settings** at the top right and change **Display Scale**.
 3. Leave the Project Manager open. You need it on the next page.
 
-## Make a project
-
-1. Open Godot. The **Project Manager** appears.
-2. Click **Create**.
-3. Name it `Catch the Coins` and choose where to save it. Godot makes a new folder for it there.
-4. For **Renderer**, choose **Compatibility**. It runs on the most computers. For a Quest game you would choose **Mobile**.
-5. Click **Create** again. The editor opens.
-
-A Godot project is just a folder. The file `project.godot` marks it as a project, and everything else you make goes beside it. To open a project someone gave you, use **Import** in the Project Manager and pick its `project.godot`.
-
-## Check that it works
-
-1. In the **Scene** panel, click **2D Scene**. You get one node called `Node2D`.
-2. Right click it, choose **Attach Script**, and click **Create**.
-3. Delete everything in the new script and paste this in:
-
-    ```gdscript
-    extends Node2D
-
-
-    func _ready() -> void:
-    	print("Hello, Godot!")
-    ```
-
-4. Click **Run Current Scene** at the top right of the editor. It's the clapperboard with the play sign, the fourth button here. Save the scene as `hello.tscn` when Godot asks.
-
-    ![The run buttons at the top right of the Godot editor]({{ site.baseurl }}/images/projects/godot/run-buttons.png)
-
-An empty window opens, and `Hello, Godot!` appears in the **Output** panel at the bottom of the editor. That is your first Godot program.
-
-**Copying code:** GDScript uses indentation like Python does. Use tabs, and don't mix tabs and spaces in one file.
-
-**Next:** [Your First Godot Game]({{ site.baseurl }}/godot/first-game)
+**Next:** [Open the OCS VR Game]({{ site.baseurl }}/godot/open-the-game)
