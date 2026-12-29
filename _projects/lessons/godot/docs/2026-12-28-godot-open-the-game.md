@@ -50,7 +50,7 @@ You only need a copy for now. You don't have to make a repo or push anything.
 2. Find your `opencs` folder, open `vr-game`, and choose `project.godot`. On Windows it's in `C:\Users\YOUR_NAME\opencs\vr-game`.
 3. Leave **Edit Now** ticked and click **Import**.
 
-**The first time is slow. It can take 10 to 15 minutes.** Godot is getting every 3D model ready for your computer. Leave it open until the bar is gone. After that, the game opens much faster.
+**The first time is slow: about 5 to 15 minutes.** Godot is getting every 3D model ready for your computer. Leave it open until the bar is gone. After that, the game opens much faster.
 
 ## Look at the files
 
@@ -75,6 +75,7 @@ A **scene** (`.tscn`) is a saved group of objects. A **script** (`.gd`) is the c
 | --- | --- |
 | `git: command not found` | Do the [OCS computer setup]({{ site.baseurl }}/tools/os) first |
 | `destination path 'vr-game' already exists` | You already have a copy. Open that one |
+| `git status` lists hundreds of new files in `models` | That's normal. Godot made them for your computer. Leave them alone |
 | Godot can't find `project.godot` | Choose the file inside `vr-game`, not the `opencs` folder |
 | The bar looks stuck | Wait. A few big models take most of the time |
 | Godot says the project was made in another version | You have a different Godot. Get 4.7.2 from [step 1]({{ site.baseurl }}/godot/setup) |
