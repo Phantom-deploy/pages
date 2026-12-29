@@ -11,6 +11,8 @@ toc: true
 
 **Step 5 of 5.** At the end of this page, you've made your own project and you know when Godot runs your code.
 
+You only need Godot for this page, from [step 1]({{ site.baseurl }}/godot/setup).
+
 ## Make the project
 
 Your own projects get a folder of their own, called `godot`. Make it first, because Godot doesn't.
