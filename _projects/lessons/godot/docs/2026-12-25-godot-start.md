@@ -38,3 +38,5 @@ Godot uses ideas from class, and you see each one work on the screen:
 - **Conditionals** decide whether you caught the coin.
 - **Procedures with parameters** run on every frame.
 - **Events** tell one part of the game that something happened in another.
+
+**Next:** [Install Godot]({{ site.baseurl }}/godot/setup)

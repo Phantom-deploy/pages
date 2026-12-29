@@ -56,15 +56,14 @@ You only need a copy for now. You don't have to make a repo or push anything.
 
 The **FileSystem** panel at the bottom left shows the project. `res://` means the `vr-game` folder.
 
-```text
-vr-game
-├── project.godot   the settings, and which scene starts first
-├── scenes          the .tscn files, one for each screen or activity
-├── scripts         the .gd files, the code
-├── models          the 3D parts, like the case and the graphics card
-├── data            the words, steps and points, in .json files
-└── addons          the plugin for VR headsets
-```
+| In `vr-game` | What it is |
+| --- | --- |
+| `project.godot` | The settings, and which scene starts first |
+| `scenes` | The `.tscn` files, one for each screen or activity |
+| `scripts` | The `.gd` files, which are the code |
+| `models` | The 3D parts, like the case and the graphics card |
+| `data` | The words, steps and points, in `.json` files |
+| `addons` | The plugin for VR headsets |
 
 A **scene** (`.tscn`) is a saved group of objects. A **script** (`.gd`) is the code that tells an object what to do. Most of what you see in the game is a scene with a script on it.
 
