@@ -52,26 +52,26 @@ There's no `.tscn` or `.gd` file yet. You make both now.
 2. Right click it, choose **Attach Script**, and click **Create**.
 3. Delete everything in the new script and paste this in:
 
-    ```gdscript
-    extends Node2D
+   ```gdscript
+   extends Node2D
 
-    var time := 0.0
-
-
-    func _ready() -> void:
-    	print("Hello, Godot!")
+   var time := 0.0
 
 
-    func _process(delta: float) -> void:
-    	time += delta
-    	if time >= 1.0:
-    		time = 0.0
-    		print("One more second")
-    ```
+   func _ready() -> void:
+   	print("Hello, Godot!")
+
+
+   func _process(delta: float) -> void:
+   	time += delta
+   	if time >= 1.0:
+   		time = 0.0
+   		print("One more second")
+   ```
 
 4. Click **Run Current Scene**, the clapperboard with the play sign. Save the scene as `hello.tscn` when Godot asks.
 
-    ![The run buttons at the top right of the Godot editor]({{ site.baseurl }}/images/projects/godot/run-buttons.png)
+   ![The run buttons at the top right of the Godot editor]({{ site.baseurl }}/images/projects/godot/run-buttons.png)
 
 An empty gray window opens. That's right, because the scene has nothing to draw. Look at the **Output** panel in the editor:
 
