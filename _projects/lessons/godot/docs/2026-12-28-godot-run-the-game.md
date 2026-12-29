@@ -24,7 +24,7 @@ A project can have hundreds of scenes. The one that opens first is the **main sc
 
 You can see the same thing in `project.godot`, which is a text file:
 
-```ini
+```text
 [application]
 
 run/main_scene="res://scenes/menus/menu.tscn"
