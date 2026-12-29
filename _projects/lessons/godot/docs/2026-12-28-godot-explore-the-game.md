@@ -16,8 +16,7 @@ Run the game with the play sign, as in [step 3]({{ site.baseurl }}/godot/run-the
 ## Sign in
 
 1. On the home menu, click **Sign in with your OCS account**.
-2. Type the same user ID and password as on this website, and click **Sign in**.
-3. Click **Play**.
+2. Type the same user ID and password as on this website, and click **Sign in**. **Choose how to play** opens.
 
 Your progress is saved to your OCS account, so you can carry on from another computer.
 
@@ -26,6 +25,8 @@ You can also click **Play locally**. Then nothing leaves your computer, and your
 ## Choose how to play
 
 A **lesson** is one job in the game, like plugging in a monitor. There are 30 of them.
+
+![Choose how to play, with a Start button for Story Mode, IRL, Act 1 and three cards]({{ site.baseurl }}/images/projects/godot/choose-how-to-play.jpg)
 
 | Card | What it's for |
 | --- | --- |
@@ -41,7 +42,9 @@ Each group of lessons has a guide on this website, with what you do and why it m
 
 ## Play IRL, Act 1
 
-Open **Story Mode**, then **IRL**. Act 1 is **Set up a pre-built PC**, and it has four lessons:
+Click **Start** beside "New here? Start with Story Mode, IRL, Act 1." If you've played before, open **Story Mode**, then **IRL**.
+
+Act 1 is **Set up a pre-built PC**, and it has four lessons:
 
 | Lesson | What you do | The idea behind it |
 | --- | --- | --- |
